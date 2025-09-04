@@ -1,0 +1,119 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: 0;
+    font-family:Arial, sans-serif, system-ui;
+    }
+    body {
+        line-height: 1.6;
+    } 
+     header {
+     background-color: #00aaff;
+     color: rgb(0, 0, 0);
+     padding: 2px;
+     text-align: center;
+     box-sizing: 0 2px 5x rgba(0,0,0,0.1)
+    }
+     nav{ 
+
+            display: flex;
+            justify-content:space-between;
+            align-items:center;
+            padding: 1rem 2rem;
+            max-width: 1200px;
+            margin: auto; }
+          .logo { 
+            font-size: 1.5rem;
+            font-weight: bold;
+           color: #333;
+            }
+            .Nav-links {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+            }
+            .Nav-links a{
+                text-decoration: none;
+                color: #414040;
+                font-weight: 500;
+             }
+    #hero {
+        padding-top: 2rem;
+        min-height: 100vh;
+        background:linear-gradient(rgba(150, 225, 246, 0.5), rgba(150, 225, 246, 0.5)),url(444.gif) ;
+        background-size:cover ;
+        background-position: center;
+        display:flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        padding: 1rem;}
+    #hero h1 {
+    font-size: 3rem;
+    margin-bottom: 1rem;}
+    .cta-buton {
+        background-color: aquamarine;
+        border: none;
+        padding: 1rem 2rem;
+        border-radius: 5px;
+        cursor: pointer;
+        margin-top: 2rem;}
+    .cta-buton:hover {
+        background-color: rgb(28, 180, 129);}
+    .submit {background-color: aquamarine;
+        border: none;
+        padding: 1rem 1rem;
+        border-radius: 5px;
+        cursor: pointer;
+        margin-top: 2px;}
+
+    .submit:hover { background-color: rgb(28, 180, 129);}
+     
+    #Descripcion {
+        padding: 4rem 2rem;
+        max-width: 2000px;
+        margin: 0 auto;
+        background:linear-gradient(rgba(150, 225, 246, 0.5), rgba(150, 225, 246, 0.5)) ;
+
+    }
+    .Descripcion-grid{
+        display: grid;
+        grid-template-columns:auto-fit, minmax(300px, 1fr) ;
+        gap: 2rem;
+    }
+    #Descripcion h1 {
+        text-align: center;
+        margin-bottom: 2rem;
+    }
+    #Descripcion h2 {
+        text-align: center;
+        margin-bottom: 2rem;
+    }
+    .des-buton {
+        background-position: center;
+         background-color: aquamarine;
+        border: none;
+        padding: 1rem 2rem;
+        border-radius: 5px;
+        cursor: pointer;
+        margin-top: 2rem;;
+    }
+    footer {
+        background-color: black;
+        color: white;
+        text-align: center;
+        padding: 1rem;
+    }
+    @media screen and(max-width:430px) {
+        nav {
+            flex-direction: column;
+            padding: 1rem;} 
+           .Nav-links {
+            flex-direction: column;
+            text-align: center;
+            margin-top: 1rem;
+            gap: 1rem;
+
+           }
+    }
